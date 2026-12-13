@@ -35,6 +35,7 @@ jobs:
       run: ./gradlew assemblePrereleaseDebug lint check
 
     - name: Upload Artifact
+      continue-on-error: true
       uses: actions/upload-artifact@v7
       with:
         name: pull-request-build
